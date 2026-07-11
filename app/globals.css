@@ -1,0 +1,49 @@
+@import "tailwindcss";
+
+:root {
+  --background: #121212;
+  --sidebar-bg: #282828; /* Lighter grey for full left panel */
+  --foreground: #ffffff;
+  --text-secondary: #9ca3af;
+  --border-color: #3f3f3f; 
+  --hover-bg: #3a3a3a;
+  --active-bg: #454545;
+  --accent-blue: #2C6BED;
+  --bubble-sent: #2C6BED;
+  --bubble-received: #2a2a2a;
+}
+
+.light {
+  --background: #ffffff;
+  --sidebar-bg: #f9fafb; /* gray-50 */
+  --foreground: #111827; /* gray-900 */
+  --text-secondary: #6b7280; /* gray-500 */
+  --border-color: #e5e7eb; /* gray-200 */
+  --hover-bg: #f3f4f6; /* gray-100 */
+  --active-bg: #e5e7eb; /* gray-200 */
+  --accent-blue: #2C6BED;
+  --bubble-sent: #2C6BED;
+  --bubble-received: #f3f4f6; /* gray-100 */
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-sidebar: var(--sidebar-bg);
+  --color-foreground: var(--foreground);
+  --color-secondary: var(--text-secondary);
+  --color-divider: var(--border-color);
+  --color-hover: var(--hover-bg);
+  --color-active: var(--active-bg);
+  --color-accent: var(--accent-blue);
+  --color-bubble-sent: var(--bubble-sent);
+  --color-bubble-received: var(--bubble-received);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans), Arial, Helvetica, sans-serif;
+  overflow: hidden; /* Desktop app style - no window scroll */
+}
